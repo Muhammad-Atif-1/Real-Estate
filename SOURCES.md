@@ -23,15 +23,9 @@ The main README uses links in context rather than as standalone promotional anch
 
 - [Project directory](https://zameendostgroup.com/projects) — portfolio view distinguishing projects by marketed status.
 - [Islamabad and Faisal Town area guide](https://zameendostgroup.com/islamabad-guide) — area overview and corridor commentary.
-- [Faisal Town Phase 2 project page](https://zameendostgroup.com/projects/faisal-town-phase-2) — published project overview, blocks, payment-plan information and buyer checklist. The page states that the group is an independent property consultant rather than the project developer and advises buyers to verify the NOC.
+- [Faisal Town Phase 2 project page](https://zameendostgroup.com/projects/faisal-town-phase-2) — published project overview, blocks, payment-plan information and buyer checklist. The page states that the group is an independent property consultant rather than the project developer.
 - [How to verify property documents before you buy](https://zameendostgroup.com/blog/how-to-verify-property-documents-before-you-buy) — practical buyer checklist.
 - [Real-estate news and market insights](https://zameendostgroup.com/blog) — article index.
-
-## Regulatory references
-
-- [Capital Development Authority: private housing schemes](https://cda.gov.pk/housing-schemes) — CDA's published explanation of LOP, NOC and completion-certificate stages for schemes within its jurisdiction.
-- [Rawalpindi Development Authority: approved housing societies](https://rda.gop.pk/ahs) — official approved-scheme information.
-- [Rawalpindi Development Authority: illegal housing societies](https://rda.gop.pk/ihs) — official warning and current status lookup.
 
 ## Important limitations
 
